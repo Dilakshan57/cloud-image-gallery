@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.npm/
+
+# Build
+dist/
+build/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Environment
+.env
+.env.local
+.aws/
+credentials
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Other
+processor_payload.zip
